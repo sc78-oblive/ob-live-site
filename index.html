@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sound Circle '78 OB LIVE｜OB LIVE 運営サイト</title>
+<meta name="description" content="日取りやエントリーなど、実行委員会からの連絡はこちらにまとめます。質問やご相談も受け付けています。">
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;background:#071f16;color:#f4f7f4;line-height:1.75}
+a{color:inherit}
+.hero{position:relative;min-height:72vh;display:flex;flex-direction:column;background:#123524 url('hero.jpg') center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,26,17,.72),rgba(4,26,17,.18) 62%,rgba(4,26,17,.05))}
+.menu-wrap{position:relative;z-index:2;padding:16px 5%}
+button.menu{width:100%;border:1px solid rgba(255,255,255,.75);background:rgba(10,45,30,.72);color:#fff;font-size:18px;font-weight:700;padding:14px;border-radius:10px;cursor:pointer}
+nav{display:none;margin-top:8px}
+nav.open{display:grid;gap:8px}
+nav a{display:block;background:rgba(10,45,30,.88);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:15px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.35)}
+.hero-text{position:relative;z-index:1;margin-top:auto;padding:48px 6% 52px;max-width:900px}
+.eyebrow{letter-spacing:.18em;font-size:13px;font-weight:700;color:#f3d27a}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.15;margin:10px 0 18px;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.hero-text p{font-size:18px;margin:0 0 26px;max-width:640px;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;background:#fff;color:#14532d;border:2px solid #fff}
+main{max-width:1080px;margin:auto;padding:20px 5% 72px}
+.page{display:none;padding-top:28px}
+.page.active{display:block}
+h2{font-size:30px;margin:0 0 20px}
+h2 .bar{display:inline-block;width:10px;height:28px;background:#a855f7;margin-right:12px;vertical-align:-4px}
+.setlist{border-top:1px solid #2c5c43}
+.row{display:grid;grid-template-columns:86px 1fr;gap:18px;padding:22px 4px;border-bottom:1px solid #2c5c43;position:relative}
+.row::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:5px;background:var(--c)}
+.num{font-family:ui-monospace,Menlo,monospace;font-size:34px;font-weight:700;color:var(--c);padding-left:16px}
+.label{color:#b7d8c2;font-size:15px;font-weight:700;letter-spacing:.06em}
+.status{font-size:32px;font-weight:800;line-height:1.3}
+.note{color:#cfe3d4}
+.news{border-left:6px solid #a855f7;background:#180f33;padding:24px 26px;border-radius:0 14px 14px 0}
+.news .meta{color:#b9a8e8;font-size:14px;font-weight:700}
+.news h3{font-size:26px;margin:6px 0 10px}
+.news p{margin:0;color:#e3def5}
+.plain p{max-width:760px}
+footer{padding:30px 5%;background:#04150e;color:#9fc3ab;font-size:14px}
+@media(min-width:760px){.row{grid-template-columns:110px 220px 1fr;align-items:center}.note{padding-top:34px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="menu-wrap">
+    <button class="menu" id="menuBtn" aria-expanded="false">メニュー</button>
+    <nav id="nav">
+      <a href="#top">トップ</a>
+      <a href="#news">お知らせ</a>
+      <a href="#entry">エントリー</a>
+      <a href="#history">沿革</a>
+      <a href="#contact">質問・相談</a>
+    </nav>
+  </div>
+  <div class="hero-text">
+    <div class="eyebrow">SOUND CIRCLE '78 OB LIVE</div>
+    <h1>OB LIVE 運営サイト</h1>
+    <p>日取りやエントリーなど、実行委員会からの連絡はこちらにまとめます。質問やご相談も受け付けています。</p>
+    <div class="actions">
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdqnOIP8FWwX14z_uVQqLrl_cNCJh1HsPj2mWHDhvL0vyCH0w/viewform">エントリーする</a>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfqxIANRbdE-WFE3PV4p4fB5dQ8E2kL4GmQqN25d7IarzNz9g/viewform">質問・相談する</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page active" id="page-top">
+    <h2><span class="bar"></span>現在の状況</h2>
+    <div class="setlist">
+      <div class="row" style="--c:#ff7a1a"><div class="num">01</div><div><div class="label">開催日</div><div class="status">調整中</div></div><div class="note">候補日をアンケート中です</div></div>
+      <div class="row" style="--c:#a855f7"><div class="num">02</div><div><div class="label">エントリー</div><div class="status">準備中</div></div><div class="note">開始したらこちらでお知らせします</div></div>
+      <div class="row" style="--c:#14b8a6"><div class="num">03</div><div><div class="label">質問・相談</div><div class="status">受付中</div></div><div class="note">フォームから送ってください</div></div>
+    </div>
+    <h2 style="margin-top:48px"><span class="bar"></span>最新のお知らせ</h2>
+    <article class="news">
+      <div class="meta">2026/12/30　その他</div>
+      <h3>運営サイトを開きました</h3>
+      <p>日取りやエントリーなど、実行委員会からの連絡はこちらにまとめます。質問やご相談はフォームから送ってください。</p>
+    </article>
+  </section>
+  <section class="page plain" id="page-news">
+    <h2><span class="bar"></span>お知らせ</h2>
+    <article class="news">
+      <div class="meta">2026/12/30　その他</div>
+      <h3>運営サイトを開きました</h3>
+      <p>日取りやエントリーなど、実行委員会からの連絡はこちらにまとめます。質問やご相談はフォームから送ってください。</p>
+    </article>
+  </section>
+  <section class="page plain" id="page-entry">
+    <h2><span class="bar"></span>エントリー</h2>
+    <p>出演を希望するバンドは、エントリーフォームから申し込んでください。意気込みも書いてください。</p>
+    <p>エントリー期間・演奏時間・参加費は未定です。決まり次第、お知らせで案内します。</p>
+    <p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdqnOIP8FWwX14z_uVQqLrl_cNCJh1HsPj2mWHDhvL0vyCH0w/viewform">エントリーする</a></p>
+  </section>
+  <section class="page plain" id="page-history">
+    <h2><span class="bar"></span>沿革</h2>
+    <p>OB LIVEをいつから、どこでやってきたかをまとめます。開催年・会場は確認でき次第、追加します。</p>
+  </section>
+  <section class="page plain" id="page-contact">
+    <h2><span class="bar"></span>質問・相談</h2>
+    <p>質問やご相談はフォームから送ってください。内容は公開されず、実行委員会だけが確認します。</p>
+    <p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfqxIANRbdE-WFE3PV4p4fB5dQ8E2kL4GmQqN25d7IarzNz9g/viewform">質問・相談する</a></p>
+  </section>
+</main>
+<footer>Sound Circle '78 OB LIVE 実行委員会</footer>
+<script>
+const btn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',open)});
+function show(){
+  const id=(location.hash||'#top').slice(1);
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+id));
+  nav.classList.remove('open');btn.setAttribute('aria-expanded','false');
+  if(id!=='top')window.scrollTo({top:document.querySelector('main').offsetTop-10,behavior:'smooth'});
+}
+window.addEventListener('hashchange',show);show();
+</script>
+</body>
+</html>
